@@ -1,0 +1,4 @@
+git clone sode.bundle sode
+cd sode
+git remote set-url origin https://github.com/MacMate93/sode.git
+git push -u origin master:main
