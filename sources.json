@@ -1,0 +1,31 @@
+{
+  "_comment": "External sources, grouped by kind. 'tier: open' sources are preferred and need no licence. Licensed sources are optional enrichment (spec 6.2).",
+  "literature": [
+    {"name": "openalex", "tier": "open", "base_url": "https://api.openalex.org"},
+    {"name": "pubmed", "tier": "open", "base_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"},
+    {"name": "crossref", "tier": "open", "base_url": "https://api.crossref.org"},
+    {"name": "semantic_scholar", "tier": "open", "base_url": "https://api.semanticscholar.org"},
+    {"name": "europepmc", "tier": "open", "base_url": "https://www.ebi.ac.uk/europepmc/webservices/rest"}
+  ],
+  "bibliometric": [
+    {"name": "icite", "tier": "open", "indicator": "rcr", "base_url": "https://icite.od.nih.gov/api"},
+    {"name": "openalex_metrics", "tier": "open", "indicator": "citation_velocity,interdisciplinarity"},
+    {"name": "scopus", "tier": "licensed", "indicator": "fwci,top_percentile", "note": "optional"},
+    {"name": "web_of_science", "tier": "licensed", "indicator": "cnci,top_percentile", "note": "optional"}
+  ],
+  "datasets": [
+    {"name": "geo", "modality": "transcriptomics", "base_url": "https://www.ncbi.nlm.nih.gov/geo"},
+    {"name": "arrayexpress", "modality": "transcriptomics", "base_url": "https://www.ebi.ac.uk/biostudies"},
+    {"name": "gtex", "modality": "transcriptomics"},
+    {"name": "tcga_cbioportal", "modality": "multi-omics"},
+    {"name": "gwas_catalog", "modality": "genomics", "base_url": "https://www.ebi.ac.uk/gwas"},
+    {"name": "pride", "modality": "proteomics", "base_url": "https://www.ebi.ac.uk/pride"},
+    {"name": "metabolights", "modality": "metabolomics", "base_url": "https://www.ebi.ac.uk/metabolights"},
+    {"name": "metabolomics_workbench", "modality": "metabolomics"},
+    {"name": "sra_ena", "modality": "sequencing", "base_url": "https://www.ebi.ac.uk/ena"},
+    {"name": "uk_biobank", "modality": "epidemiology", "note": "application/consent required"},
+    {"name": "dbgap", "modality": "genomics", "note": "controlled access"},
+    {"name": "open_targets", "modality": "target-disease"},
+    {"name": "cochrane_prospero", "modality": "systematic_review"}
+  ]
+}

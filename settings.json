@@ -1,0 +1,45 @@
+{
+  "_comment": "Run settings: budgets, enabled agents, and execution order. Agents are modular roles with configurable execution (spec 4/5).",
+  "budget": {
+    "tokens": 2000000,
+    "api_calls": 5000,
+    "compute_seconds": 3600,
+    "spend_usd": 50
+  },
+  "agents": {
+    "hot_topic_radar": true,
+    "historical_literature_hunter": true,
+    "frontier_literature_hunter": true,
+    "orphan_detector": true,
+    "contradiction_hunter": true,
+    "cross_domain_connector": true,
+    "mechanism_explorer": true,
+    "hypothesis_generator": true,
+    "novelty_auditor": true,
+    "citation_auditor": true,
+    "scientific_critic": true,
+    "dataset_hunter": true,
+    "computational_scientist": true,
+    "impact_predictor": true,
+    "research_director": true
+  },
+  "agent_order": [
+    "hot_topic_radar",
+    "frontier_literature_hunter",
+    "historical_literature_hunter",
+    "orphan_detector",
+    "contradiction_hunter",
+    "cross_domain_connector",
+    "mechanism_explorer",
+    "hypothesis_generator",
+    "novelty_auditor",
+    "citation_auditor",
+    "dataset_hunter",
+    "computational_scientist",
+    "impact_predictor",
+    "scientific_critic",
+    "research_director"
+  ],
+  "human_approval_required": true,
+  "may_return_zero": true
+}

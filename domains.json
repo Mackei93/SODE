@@ -1,0 +1,21 @@
+{
+  "_comment": "Dynamic domain registry (spec 1.2). Add a domain = add an entry here + bind its sources/datasets. No agent code is domain-specific.",
+  "domains": [
+    {"name": "oncology", "enabled": true, "note": "cancer biology & therapy"},
+    {"name": "neuroscience", "enabled": true, "note": "nervous system"},
+    {"name": "aging", "enabled": true, "note": "geroscience / longevity"},
+    {"name": "immunology", "enabled": true, "note": "immune system"},
+    {"name": "genetics", "enabled": true, "note": "heredity & variation"},
+    {"name": "genomics", "enabled": true, "note": "genome-scale"},
+    {"name": "microbiome", "enabled": true, "note": "host-microbe"},
+    {"name": "pharmacology", "enabled": true, "note": "drugs & targets"},
+    {"name": "drug_repurposing", "enabled": true, "note": "new uses for known drugs"},
+    {"name": "metabolic_disease", "enabled": true, "note": "metabolism & disease"},
+    {"name": "reproductive_biology", "enabled": true, "note": "reproduction"},
+    {"name": "environmental_science", "enabled": true, "note": "exposures & ecosystems"},
+    {"name": "evolutionary_biology", "enabled": true, "note": "evolution"},
+    {"name": "plant_biology", "enabled": true, "note": "plant science"},
+    {"name": "epidemiology", "enabled": true, "note": "population health"},
+    {"name": "computational_biology", "enabled": true, "note": "methods & modeling"}
+  ]
+}

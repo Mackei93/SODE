@@ -1,0 +1,17 @@
+{
+  "_comment": "Active weight profile (spec 7.2). weights must sum to 1.0. caps implement the anti-hype rule (spec 7.4).",
+  "profile": "initial-v2",
+  "weights": {
+    "scientific_novelty": 0.25,
+    "citation_reach_potential": 0.25,
+    "evidence_strength": 0.20,
+    "computational_testability": 0.15,
+    "biological_significance": 0.10,
+    "cost_efficiency": 0.05
+  },
+  "caps": {
+    "min_novelty": 0.35,
+    "min_evidence_strength": 0.30,
+    "hype_cap_total": 0.40
+  }
+}
