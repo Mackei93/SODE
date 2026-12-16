@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Caches / artifacts
+.pytest_cache/
+.cache/
+cache/
+*.log
+
+# Local secrets / env -- NEVER commit
+.env
+.env.local
+
+# Data (keep raw downloads out of git; they are untrusted and large)
+data/
+*.parquet
+*.sqlite

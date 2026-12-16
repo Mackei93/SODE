@@ -1,0 +1,24 @@
+# Local Postgres + pgvector for the SODE knowledge store.
+#   docker compose up -d
+#   psql postgresql://sode:sode@localhost:5432/sode -f db/schema.sql
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: sode
+      POSTGRES_PASSWORD: sode
+      POSTGRES_DB: sode
+    ports:
+      - "5432:5432"
+    volumes:
+      - sode_pgdata:/var/lib/postgresql/data
+      # schema is applied automatically on first boot of an empty volume:
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sode -d sode"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  sode_pgdata:
